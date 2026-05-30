@@ -1,0 +1,17 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+config/name="JIHANTEST MVP V80 Node Composed Visual"
+run/main_scene="res://scenes/Game.tscn"
+config/features=PackedStringArray("4.0", "Mobile")
+
+[display]
+window/size/viewport_width=720
+window/size/viewport_height=820
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+
+[rendering]
+renderer/rendering_method="mobile"
+textures/canvas_textures/default_texture_filter=0
